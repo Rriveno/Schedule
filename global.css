@@ -1,0 +1,59 @@
+#box {
+    border: 10px aquamarine solid;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+.school {
+    background-color: orange;
+}
+
+.chud {
+    background-color: darkorchid;
+}
+
+.fun {
+    background-color: blue;
+}
+
+.lesson {
+    background-color: green;
+}
+
+.travel {
+    background-color: yellow;
+}
+
+.sleep {
+    background-color: gray;
+}
+
+.important {
+    background-color: rgba(138, 0, 0, 7.5)
+}
+
+.gym {
+    background-color: teal;
+}
+
+.skate {
+    background-color: goldenrod;
+}
+
+tr > :first-child {
+    background-color: white;
+    color: black;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+/* 
+td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+} */
