@@ -6,6 +6,7 @@ th, td {
     border: 1px solid black;
     padding: 10px;
     text-align: center;
+    background-color: white;
 }
 
 .school {
@@ -51,9 +52,7 @@ tr > :first-child {
     font-size: 16px;
 }
 
-/* 
-td {
-    border: 1px solid black;
-    padding: 10px;
-    text-align: center;
-} */
+
+body {
+    background-color: rosybrown;
+}
